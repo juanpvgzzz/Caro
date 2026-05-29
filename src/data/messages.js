@@ -1,0 +1,17 @@
+export const messages = [
+  "Te pienso todos los dias, te extraño todo el tiempo",
+  "No sé cuanto tiempo estaré vivo pero esto servirá para que siempre recuerdes lo mucho que te amo.",
+  "Tu sonrisa tiene algo que alegra todo.",
+  "Me encanta el olor de tu sobacos",
+  "Si fuera perro cada vez que te viera diria guau AJAJAJAJA.",
+  "No todos los días son buenos pero siempre hay algo bueno en los días malos",
+  "Te amo con todo mi corazón mi pastelito de pollo.",
+  "No importa cuántas veces presiones el botón, siempre habrá algo lindo para ti.",
+  "Eres como ese nivel secreto que uno no esperaba encontrar, pero termina siendo el mejor.",
+  "Qué es lo que somos? puro kuervo",
+  "Carolina, tienes algo bonito que hace que todo se sienta más especial.",
+  "De verdad que soy afortunuado de tenerte conmigo.",
+  "Ojalá esta página te saque aunque sea una sonrisita.",
+  "En este pequeño mundo pixelado, tú eres la protagonista.",
+  "Cada clic es una forma de recordarte lo importante que eres.",
+];
